@@ -1,0 +1,254 @@
+{
+  "model.embed_tokens": {
+    "input": [
+      256,
+      6
+    ],
+    "output": [
+      256,
+      6,
+      32
+    ]
+  },
+  "attention_mask": [
+    256,
+    1,
+    6,
+    6
+  ],
+  "rope_cos": [
+    1,
+    6,
+    8
+  ],
+  "rope_sin": [
+    1,
+    6,
+    8
+  ],
+  "model.layers.0.self_attn.q_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      32
+    ]
+  },
+  "model.layers.0.self_attn.k_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      16
+    ]
+  },
+  "model.layers.0.self_attn.v_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      16
+    ]
+  },
+  "model.layers.0.self_attn.o_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      32
+    ]
+  },
+  "model.layers.0.mlp.gate_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      64
+    ]
+  },
+  "model.layers.0.mlp.up_proj": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      64
+    ]
+  },
+  "model.layers.0.mlp.down_proj": {
+    "input": [
+      256,
+      6,
+      64
+    ],
+    "output": [
+      256,
+      6,
+      32
+    ]
+  },
+  "model.norm": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      32
+    ]
+  },
+  "lm_head": {
+    "input": [
+      256,
+      6,
+      32
+    ],
+    "output": [
+      256,
+      6,
+      9
+    ]
+  },
+  "attention_weights": [
+    256,
+    4,
+    6,
+    6
+  ],
+  "hidden_states": [
+    [
+      256,
+      6,
+      32
+    ],
+    [
+      256,
+      6,
+      32
+    ],
+    [
+      256,
+      6,
+      32
+    ]
+  ],
+  "logits": [
+    256,
+    6,
+    9
+  ],
+  "weights": {
+    "model.embed_tokens.weight": [
+      9,
+      32
+    ],
+    "model.layers.0.self_attn.q_proj.weight": [
+      32,
+      32
+    ],
+    "model.layers.0.self_attn.k_proj.weight": [
+      16,
+      32
+    ],
+    "model.layers.0.self_attn.v_proj.weight": [
+      16,
+      32
+    ],
+    "model.layers.0.self_attn.o_proj.weight": [
+      32,
+      32
+    ],
+    "model.layers.0.self_attn.q_norm.weight": [
+      8
+    ],
+    "model.layers.0.self_attn.k_norm.weight": [
+      8
+    ],
+    "model.layers.0.mlp.gate_proj.weight": [
+      64,
+      32
+    ],
+    "model.layers.0.mlp.up_proj.weight": [
+      64,
+      32
+    ],
+    "model.layers.0.mlp.down_proj.weight": [
+      32,
+      64
+    ],
+    "model.layers.0.input_layernorm.weight": [
+      32
+    ],
+    "model.layers.0.post_attention_layernorm.weight": [
+      32
+    ],
+    "model.layers.1.self_attn.q_proj.weight": [
+      32,
+      32
+    ],
+    "model.layers.1.self_attn.k_proj.weight": [
+      16,
+      32
+    ],
+    "model.layers.1.self_attn.v_proj.weight": [
+      16,
+      32
+    ],
+    "model.layers.1.self_attn.o_proj.weight": [
+      32,
+      32
+    ],
+    "model.layers.1.self_attn.q_norm.weight": [
+      8
+    ],
+    "model.layers.1.self_attn.k_norm.weight": [
+      8
+    ],
+    "model.layers.1.mlp.gate_proj.weight": [
+      64,
+      32
+    ],
+    "model.layers.1.mlp.up_proj.weight": [
+      64,
+      32
+    ],
+    "model.layers.1.mlp.down_proj.weight": [
+      32,
+      64
+    ],
+    "model.layers.1.input_layernorm.weight": [
+      32
+    ],
+    "model.layers.1.post_attention_layernorm.weight": [
+      32
+    ],
+    "model.norm.weight": [
+      32
+    ]
+  }
+}

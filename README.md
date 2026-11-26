@@ -1,5 +1,9 @@
 # LLM 从零学起：AI 通用能力与面试准备
 
+**新课：[12 · 小型 Qwen3 的真实 RL 更新](12-transformer-rl/lesson.ipynb)**：逐层梯度形状、Q 投影手算、真实训练和保存重载。
+
+**新课：[11 · 数据处理、合成数据与 RLHF](11-data-rlhf/README.md)**：从采购原文、问答样本到偏好标注、奖励模型与策略更新，含本地 Jupyter 实操。
+
 **新课：[10 · RL：一句话的奖励怎样更新每个 token](10-rl-tokens/lesson.ipynb)**：逐 token 条件概率、结束符、梯度累加，附真实 Qwen 输出对照。
 
 **新课：[09 · RL：奖励怎样改变回答概率](09-rl-basics/lesson.ipynb)**：本地 CPU 逐格观察奖励、优势、loss、梯度和参数更新。

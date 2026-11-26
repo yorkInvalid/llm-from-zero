@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="864pt" viewBox="0 0 1080 864" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T22:42:05.159377</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 864 
+L 1080 864 
+L 1080 0 
+L 0 0 
+z
+" style="fill: #f8faff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 37.26 183.6 
+L 481.14 183.6 
+Q 488.7 183.6 488.7 177.552 
+L 488.7 98.928 
+Q 488.7 92.88 481.14 92.88 
+L 37.26 92.88 
+Q 29.7 92.88 29.7 98.928 
+L 29.7 177.552 
+Q 29.7 183.6 37.26 183.6 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #ffe7e1; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 37.26 304.56 
+L 481.14 304.56 
+Q 488.7 304.56 488.7 298.512 
+L 488.7 219.888 
+Q 488.7 213.84 481.14 213.84 
+L 37.26 213.84 
+Q 29.7 213.84 29.7 219.888 
+L 29.7 298.512 
+Q 29.7 304.56 37.26 304.56 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #ffe7e1; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 37.26 442.8 
+L 481.14 442.8 
+Q 488.7 442.8 488.7 436.752 
+L 488.7 340.848 
+Q 488.7 334.8 481.14 334.8 
+L 37.26 334.8 
+Q 29.7 334.8 29.7 340.848 
+L 29.7 436.752 
+Q 29.7 442.8 37.26 442.8 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #ffe7e1; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 37.26 615.6 
+L 481.14 615.6 
+Q 488.7 615.6 488.7 609.552 
+L 488.7 479.088 
+Q 488.7 473.04 481.14 473.04 
+L 37.26 473.04 
+Q 29.7 473.04 29.7 479.088 
+L 29.7 609.552 
+Q 29.7 615.6 37.26 615.6 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #e6f5ed; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 37.26 771.12 
+L 481.14 771.12 
+Q 488.7 771.12 488.7 765.072 
+L 488.7 660.528 
+Q 488.7 654.48 481.14 654.48 
+L 37.26 654.48 
+Q 29.7 654.48 29.7 660.528 
+L 29.7 765.072 
+Q 29.7 771.12 37.26 771.12 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #f0f2f5; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 555.66 270 
+L 1042.74 270 
+Q 1050.3 270 1050.3 263.952 
+L 1050.3 98.928 
+Q 1050.3 92.88 1042.74 92.88 
+L 555.66 92.88 
+Q 548.1 92.88 548.1 98.928 
+L 548.1 263.952 
+Q 548.1 270 555.66 270 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #e7f0ff; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 555.66 486 
+L 1042.74 486 
+Q 1050.3 486 1050.3 479.952 
+L 1050.3 323.568 
+Q 1050.3 317.52 1042.74 317.52 
+L 555.66 317.52 
+Q 548.1 317.52 548.1 323.568 
+L 548.1 479.952 
+Q 548.1 486 555.66 486 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #f0e9ff; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 555.66 771.12 
+L 1042.74 771.12 
+Q 1050.3 771.12 1050.3 765.072 
+L 1050.3 539.568 
+Q 1050.3 533.52 1042.74 533.52 
+L 555.66 533.52 
+Q 548.1 533.52 548.1 539.568 
+L 548.1 765.072 
+Q 548.1 771.12 555.66 771.12 
+z
+" clip-path="url(#pe357b7a465)" style="fill: #e6f5ed; stroke: #a7b9ce; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 21px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #17304a" x="540" y="33.6375" transform="rotate(-0 540 33.6375)">04 / 反向：标量 loss 如何变成同形状权重梯度？</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #17304a" x="540" y="59.805313" transform="rotate(-0 540 59.805313)">下图为前向计算图的反向求导；不是另一个模型产生任意梯度后再强行匹配维度。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(232.619531 125.7)">标量 loss []</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(158.406484 142.040156)">∂L/∂picked[b,t] = −A[b] × mask[b,t] / B</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(194.959141 158.540156)">得到 picked.grad [256,2]</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 259.2 183.443906 
+Q 259.2 198.722459 259.2 212.212157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 261.2 208.212157 
+L 259.2 212.212157 
+L 257.2 208.212157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(185.297188 246.566328)">gather + log_softmax 的反向</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(195.399141 263.000156)">回答 logits.grad [256,2,9]</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(170.115469 279.500156)">scatter 回全长 logits.grad [256,6,9]</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 259.2 304.403906 
+Q 259.2 319.682459 259.2 333.172157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 261.2 329.172157 
+L 259.2 333.172157 
+L 257.2 329.172157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(146.558281 367.938672)">LM Head → 最终 Norm → Block 1 → Block 0</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(199.633281 384.576172)">隐藏向量梯度 [256,6,32]</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(154.7 400.976484)">分支梯度累加、残差传递、线性层链式求导</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(204.701016 417.295156)">一直回到 Embedding</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 259.2 442.643906 
+Q 259.2 457.922459 259.2 471.412157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 261.2 467.412157 
+L 259.2 471.412157 
+L 257.2 467.412157 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(193.2 515.302344)">共享权重需要合并两条贡献</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(163.053984 531.802344)">Wembed / Whead 同一个 [9,32] 参数</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(198.7 548.296328)">输出头路径给它一份梯度</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(164.826016 564.680313)">输入 Embedding 路径也给它一份梯度</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(215.798984 581.291172)">相加后仍是 [9,32]</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(226.2 683.766016)">实际形状对照</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(191.141797 700.100156)">Wq [32,32] → grad [32,32]</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(192.131797 716.600156)">Wk [16,32] → grad [16,32]</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(181.995469 733.100156)">Wgate [64,32] → grad [64,32]</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(185.368516 749.600156)">RMSNorm γ [32] → grad [32]</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(742.974375 140.73)">放大：第一层 Q 投影</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(744.252187 158.657812)">前向 Q = Xn @ Wq.T</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(713.40375 176.712187)">Xn 是归一化后的输入 [256,6,32]</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(689.1375 194.76)">展平：Xflat [1536,32]，dQflat [1536,32]</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(723.155625 212.477812)">Wq.grad = dQflat.T @ Xflat</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(711.1875 230.76)">[32,1536] @ [1536,32] → [32,32]</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 488.00127 397.44 
+Q 507.601093 397.44 525.412062 397.44 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 521.412062 395.44 
+L 525.412062 397.44 
+L 521.412062 399.44 
+" style="fill: none; stroke: #c04435; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(730.44 370.145625)">为什么自然与 W 同形状？</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(726.240938 387.905625)">Wq.grad[i,j] = ∂L / ∂Wq[i,j]</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(700.4025 406.12125)">1024 个参数元素，各自有一个偏导数</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(705.029063 424.115625)">原位置排好，就是 [32,32] 梯度矩阵</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(698.47875 441.93)">实测：手算与 autograd 最大差值 = 0</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(720.676875 593.49)">实际更新一个元素 Wq[18,19]</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(736.334063 611.676563)">旧参数 = 0.0424291454</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(700.873125 629.652187)">梯度 = 0.0018377628；SGD lr = 0.05</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(727.633125 647.676563)">新参数 = 旧参数 − lr × 梯度</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(755.834063 666.095625)">= 0.0423372574</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(799.2 679.32)"/>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(710.914688 701.55)">optimizer.step() 修改原权重数值</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #17304a" transform="translate(727.2 719.646562)">模型的层数、参数形状不变</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #17304a" x="540" y="833.272812" transform="rotate(-0 540 833.272812)">梯度热力图、逐层 .grad 形状、手算矩阵乘法、真实训练和权重重载：均可在 lesson.ipynb 中复现。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe357b7a465">
+   <rect x="0" y="0" width="1080" height="864"/>
+  </clipPath>
+ </defs>
+</svg>
