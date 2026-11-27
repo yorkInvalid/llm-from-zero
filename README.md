@@ -1,5 +1,7 @@
 # LLM 从零学起：AI 通用能力与面试准备
 
+**新课：[13 · 完整的小型 RLHF 后训练实验](13-full-rlhf/lesson.ipynb)**：SFT、个人偏好、Transformer 奖励模型、独立 Critic 与 PPO-Clip，逐步检查原 Transformer 的参数更新。
+
 **新课：[12 · 小型 Qwen3 的真实 RL 更新](12-transformer-rl/lesson.ipynb)**：逐层梯度形状、Q 投影手算、真实训练和保存重载。
 
 **新课：[11 · 数据处理、合成数据与 RLHF](11-data-rlhf/README.md)**：从采购原文、问答样本到偏好标注、奖励模型与策略更新，含本地 Jupyter 实操。
