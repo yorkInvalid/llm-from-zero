@@ -44,4 +44,6 @@ txt(49,12,'红色虚线：backward + optimizer.step\n只更新对应模型的原
 txt(50,3,'old_logp：本轮采样时的 Actor 概率；Reference：整个 PPO 阶段固定的 SFT 副本。两者不同。',11)
 fig.savefig(root/'four-models.png',dpi=150)
 fig.savefig(root/'four-models.svg')
+svg = root/'four-models.svg'
+svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
 fig.savefig('/tmp/roles-preview.png',dpi=70)
