@@ -1,0 +1,105 @@
+{
+  "source": "第13课本机演示偏好运行，2026-11-27；非等预算算法排名",
+  "source_commit": "a3402c8",
+  "preferences": [
+    {
+      "question": 0,
+      "chosen": 1,
+      "rejected": 0,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 0,
+      "chosen": 0,
+      "rejected": 2,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 0,
+      "chosen": 0,
+      "rejected": 3,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 0,
+      "chosen": 1,
+      "rejected": 2,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 0,
+      "chosen": 1,
+      "rejected": 3,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 1,
+      "chosen": 3,
+      "rejected": 2,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 1,
+      "chosen": 2,
+      "rejected": 0,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 1,
+      "chosen": 2,
+      "rejected": 1,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 1,
+      "chosen": 3,
+      "rejected": 0,
+      "source": "teaching_demo"
+    },
+    {
+      "question": 1,
+      "chosen": 3,
+      "rejected": 1,
+      "source": "teaching_demo"
+    }
+  ],
+  "sft_probs": [
+    [
+      0.4993031620979309,
+      0.49957597255706787,
+      0.0005584380123764277,
+      0.0005625074845738709
+    ],
+    [
+      0.000567942566704005,
+      0.0005522408173419535,
+      0.49953359365463257,
+      0.49934616684913635
+    ]
+  ],
+  "ppo_probs": [
+    [
+      0.06584423035383224,
+      0.9316036105155945,
+      0.0019128655549138784,
+      0.0006393702933564782
+    ],
+    [
+      0.002350281225517392,
+      0.0014280832838267088,
+      0.0618525967001915,
+      0.9343690276145935
+    ]
+  ],
+  "ppo_reference_kl": 0.4552537202835083,
+  "config": {
+    "seed": 23,
+    "rollout_seed": 25,
+    "batch_size": 64,
+    "iterations": 40,
+    "ppo_epochs": 4,
+    "beta": 0.1,
+    "actor_lr": 0.0003
+  },
+  "label_source": "teaching_demo"
+}
