@@ -1,5 +1,7 @@
 # LLM 从零学起：AI 通用能力与面试准备
 
+**新课：[15 · GRPO 组内相对优势](15-grpo/lesson.ipynb)**：同题多次采样、组内奖励比较、零方差组、clipped loss 与真实 Transformer 更新。
+
 **新课：[14 · DPO 直接偏好优化](14-dpo/lesson.ipynb)**：同一 SFT 起点与偏好，拆解 loss 和梯度，对照 PPO 实测记录。
 
 **新课：[13 · 完整的小型 RLHF 后训练实验](13-full-rlhf/lesson.ipynb)**：SFT、个人偏好、Transformer 奖励模型、独立 Critic 与 PPO-Clip，逐步检查原 Transformer 的参数更新。
