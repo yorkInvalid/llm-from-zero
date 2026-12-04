@@ -1,5 +1,7 @@
 # LLM 从零学起：AI 通用能力与面试准备
 
+**新课：[16 · 评测与奖励漏洞](16-evaluation/lesson.ipynb)**：分组划分、验证集选模、评分器反例、奖励上升但正确率下降的真实训练对照。
+
 **新课：[15 · GRPO 组内相对优势](15-grpo/lesson.ipynb)**：同题多次采样、组内奖励比较、零方差组、clipped loss 与真实 Transformer 更新。
 
 **新课：[14 · DPO 直接偏好优化](14-dpo/lesson.ipynb)**：同一 SFT 起点与偏好，拆解 loss 和梯度，对照 PPO 实测记录。
